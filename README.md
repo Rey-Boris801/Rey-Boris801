@@ -1,3 +1,5 @@
+<img width="736" height="414" alt="ciudad neg" src="https://github.com/user-attachments/assets/2aa47e53-cc94-4417-98ef-8786f91485c3" />
+
 ## HEY, I'M BORIS!
 
 [![LinkedIn Badge](https://img.shields.io/badge/-Boris%20Rey-blue?style=social&logo=Linkedin&logoColor=blue&link=https://www.linkedin.com/in/boros-rey-a5873b373/)](https://www.linkedin.com/in/boros-rey-a5873b373/)

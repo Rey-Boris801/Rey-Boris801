@@ -13,4 +13,4 @@
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Rey-Boris801&theme=whatsapp-dark)](https://git.io/streak-stats)
 
-
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Rey-Boris801&layout=compact&theme=tokyonight)
